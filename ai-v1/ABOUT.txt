@@ -1,0 +1,18 @@
+EduStat 公開教學版　中文語意檢索
+模型與運算工具僅於使用者啟用時從本站載入。題目、說明與教學指引為自編資料，非軟體原廠或模型作者背書。
+
+BAAI BGE-small-zh-v1.5, MIT, original model and citation
+https://huggingface.co/BAAI/bge-small-zh-v1.5
+https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE
+BGE-LICENSE.txt
+Quantized ONNX model and vocabulary, Xenova, revision 75c43b069aac4d136ba6bc1122f995fedcfd2781
+https://huggingface.co/Xenova/bge-small-zh-v1.5/tree/75c43b069aac4d136ba6bc1122f995fedcfd2781
+onnx/model_quantized.onnx is served unchanged as zh.onnx. SHA-256 15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc.
+vocab.txt is unchanged. EduStat uses separate WordPiece preprocessing, CLS pooling, L2 normalization, and cosine retrieval.
+
+Microsoft ONNX Runtime Web 1.31.1, MIT
+https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.31.1.tgz
+sha512-5GeH+bWQ+HxM10z7erGlsWqryrwMbSvm/1tkIsKTT48g0fI19VXVVC435t4t7VsPdSQeS7NmuZPXrQ73k82URw==
+dist/ort.wasm.min.mjs, dist/ort-wasm-simd-threaded.mjs and dist/ort-wasm-simd-threaded.wasm, unmodified, .mjs served with the .js extension for static hosting.
+https://github.com/microsoft/onnxruntime/tree/v1.31.1
+ORT-LICENSE.txt and ORT-NOTICES.txt
