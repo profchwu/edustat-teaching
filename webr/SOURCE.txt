@@ -1,0 +1,5 @@
+WebR 0.6.1, unmodified npm distribution.
+License: GPL-3 for distribution binaries, MIT for JS helpers; see LICENSE.md.
+Corresponding WebR source and build dependencies: https://github.com/r-wasm/webr/tree/v0.6.1
+Source release: https://github.com/r-wasm/webr/archive/refs/tags/v0.6.1.tar.gz
+Upstream R: https://cran.r-project.org/src/base/

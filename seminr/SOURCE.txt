@@ -1,0 +1,8 @@
+SEMinR 2.6.0 (GPL-3), Soumya Ray, Nicholas Patrick Danks, André Calero Valdez and contributors.
+https://cran.r-project.org/package=seminr
+Source included alongside this notice: seminr_2.6.0.tar.gz
+https://cran.r-project.org/src/contrib/seminr_2.6.0.tar.gz
+SHA256 b0c3ca99df2511735d53a39adebd9af2db64af64aeb5fb350e14f807e8abe5a5
+License: GPL-3.txt. Distributed without warranty.
+library.json contains the unmodified R code database, loader, package description, namespace and required metadata from the R 4.6.2 installation, each file stored as base64 by relative path. To rebuild, install the enclosed archive with R CMD INSTALL and its Imports, read the files named by Object.keys(library.json) in the installed seminr directory and base64 encode each file as a JSON value. Recalculate the SHA-256 integrity check for the new JSON. Data collections, help files, diagrams, CB-SEM and additional packages are not included in this runtime subset. Only the documented PLS workflow is tested.
+EduStat's standalone analyze.R script is included as source. WebR is distributed separately under ../webr/.
