@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-E9ZhvKylDXEW1hF2Gj4+XegGrOnsti5sGSIkFwAgpuw='; worker-src 'self'; connect-src https://api.openai.com/v1/responses https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0DBr7CT7Bib77qvrFr5Y/RGQ0cLIs76PWmrmJbJFExE='; worker-src 'self'; connect-src https://api.openai.com/v1/responses https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="icon" href="data:,">
 <title>雲端 AI 統計助理｜EduStat AI Lab</title>
 <style>
@@ -12,7 +12,7 @@
 </style></head>
 <body><main>
 <nav><a href="./#/assistant">← 免金鑰 AI 小幫手</a><a href="./#/assistant/data">只在本機分析 Excel →</a></nav>
-<header><div class="brand"><small>EDUSTAT AI LAB　／　進階選用</small><small>流水號 0047 · 開發更新日期 2026-12-23</small></div>
+<header><div class="brand"><small>EDUSTAT AI LAB　／　進階選用</small><small>流水號 0048 · 開發更新日期 2026-12-24</small></div>
 <h1>雲端 AI 統計助理</h1>
 <p>使用自己的 OpenAI 或 Gemini API Key。先預覽內容，再決定是否傳送資料。</p>
 <small>開發者：國立清華大學 數理教育研究所 吳智鴻教授</small></header>
@@ -239,7 +239,7 @@
   forgetReview()
   el("setup").disabled=true
   status.textContent="已向 "+s.p.name+" 發出請求，等待回覆中…"
-  record={版本:"流水號 0047 · 開發更新日期 2026-12-23",時間:new Date().toISOString(),接收者:s.p.name,模型:s.p.model,用途:"統計輔導",問題傳送同意:true,工作表原始值同意:s.withSheet,資料列:s.rows,欄數:s.cols,狀態:"已發起請求，未確認接收"}
+  record={版本:"流水號 0048 · 開發更新日期 2026-12-24",時間:new Date().toISOString(),接收者:s.p.name,模型:s.p.model,用途:"統計輔導",問題傳送同意:true,工作表原始值同意:s.withSheet,資料列:s.rows,欄數:s.cols,狀態:"已發起請求，未確認接收"}
   try{
    const res=await request(s,token,controller.signal)
    if(active!==controller)return
